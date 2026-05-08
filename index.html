@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styling.css" />
+  </head>
+  <body>
+    <div class="pokedex">
+      <div class="header">
+        <div class="lamp"></div>
+        <div>
+          <h1 class="text">PokeDex</h1>
+          <p class="text">Nationale pokedex - Kanto regio</p>
+        </div>
+      </div>
+
+      <input class="zoekbalk" type="text" id="zoekinput" />
+      <button class="zoekknop" id="zoek-knop">Search</button>
+      <div id="grid" grid-template-columns="repeat(3, 1fr)" class="grid">
+        <div class="card">
+          <div class="card-header"></div>
+        </div>
+      </div>
+      <div id="popup" class="popup verborgen">
+        <div id="popup-content" class="popup-content">
+
+          <span class="sluit" onclick="sluitPopup()">✖</span>
+
+          <img id="popup-img" />
+          
+          <h2 id="popup-naam"></h2>
+
+          <p id="popup-beschrijving"></p>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+  </body>
+</html>
